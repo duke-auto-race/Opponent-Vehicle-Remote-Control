@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "Motor test",
+			"path": "../../Motor test"
+		},
+		{
+			"name": "PS4 Combined Control",
+			"path": ".."
+		},
+		{
+			"name": "Servo Test",
+			"path": "../../Servo Test"
+		}
+	],
+	"settings": {}
+}
